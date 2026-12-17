@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#starGrad)" />
+  <path d="M256 96L305.6 197L417.2 213.2L336.6 291.8L355.6 402.8L256 350.4L156.4 402.8L175.4 291.8L94.8 213.2L206.4 197L256 96Z" fill="#ffffff" />
+</svg>
